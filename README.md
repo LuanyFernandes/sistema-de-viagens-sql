@@ -1,27 +1,79 @@
-Sistema de Gerenciamento de Viagens (SQL)
+Este projeto consiste na modelagem e implementação de um banco de dados relacional para um sistema de gerenciamento de viagens. O objetivo foi aplicar conceitos fundamentais de Banco de Dados utilizando SQL, com foco em integridade referencial, organização estrutural e boas práticas de modelagem.
 
-Projeto de banco de dados relacional desenvolvido para simular um sistema de reservas de viagens.
+O sistema simula o funcionamento básico de uma plataforma de reservas de viagens, permitindo o cadastro de usuários, destinos turísticos e a realização de reservas vinculadas.
 
-🔹 Estrutura:
+🎯 Objetivos do Projeto
 
-Tabela usuarios
+Desenvolver a modelagem relacional de um sistema real
 
-Tabela destinos
+Aplicar chaves primárias e estrangeiras
 
-Tabela reservas
+Garantir integridade referencial entre tabelas
 
-Relacionamentos com FOREIGN KEY
+Utilizar constraints como NOT NULL, UNIQUE e AUTO_INCREMENT
+
+Executar consultas com JOIN e funções agregadas
+
+🏗 Estrutura do Banco
+
+O banco de dados é composto por três tabelas principais:
+
+usuarios
+
+Cadastro de clientes
+
+Email com restrição UNIQUE
+
+Dados de identificação e nascimento
+
+destinos
+
+Cadastro de destinos turísticos
+
+Informações de localização e preço
+
+reservas
+
+Relacionamento entre usuários e destinos
+
+Controle de status da reserva
+
+Integridade garantida por FOREIGN KEY
+
+🛠 Tecnologias Utilizadas
+
+MySQL / MariaDB
+
+phpMyAdmin
+
+SQL (DDL e DML)
+
+💡 Conceitos Aplicados
+
+Modelagem relacional
 
 Integridade referencial
 
-Constraints UNIQUE e AUTO_INCREMENT
+INNER JOIN
 
-🔹 Conceitos aplicados:
+Funções de agregação (MAX, TIMESTAMPDIFF)
 
-JOIN
+Manipulação de dados (INSERT, UPDATE, DELETE)
 
-Funções agregadas (MAX, TIMESTAMPDIFF)
+Controle de constraints
 
-Chaves primárias e estrangeiras
+🚀 Aprendizados
 
-Modelagem relacional
+Durante o desenvolvimento, foram trabalhados e solucionados erros relacionados a:
+
+Violação de chave estrangeira
+
+Duplicidade de chave primária
+
+Restrição UNIQUE
+
+Tipos de dados incorretos
+
+Estruturação correta de consultas SQL
+
+O projeto reforça a importância da organização estrutural do banco de dados e da hierarquia entre tabelas pai e filha.
